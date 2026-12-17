@@ -1,30 +1,30 @@
 function dessinerCourbes(naissances,dep) {
   const races = d3.rollups(
       naissances,
-      v => d3.sum(v, d => +d.nb),   // total de 2008 à 2023
+      v => d3.sum(v, d => +d.nb),   // total des années
       d => d.race
     )
-    .sort((a, b) => b[1] - a[1])    // du plus grand au plus petit
-    .slice(0, 12)                   // les 12 premières
-    .map(d => d[0]);                // on garde seulement le nom
+    .sort((a, b) => b[1] - a[1])    
+    .slice(0, 12)                
+    .map(d => d[0]);          
 
   const annees = d3.range(2008, 2024);
   const donnees = dep ? naissances.filter(d => d.dep === dep) : naissances;
   const parRace = d3.rollup(
     donnees,
     v => d3.sum(v, d => +d.nb),
-    d => d.race,       // GROUP BY race...
-    d => +d.annee      // ... puis année
+    d => d.race,    
+    d => +d.annee  
   );
-  const L = 200, H = 120; //taille
-  const m = { haut: 22, droite: 12, bas: 20, gauche: 40 }; // marges
+  const L = 200, H = 120; 
+  const m = { haut: 22, droite: 12, bas: 20, gauche: 40 }; 
   const x = d3.scaleLinear().domain([2008, 2023]).range([m.gauche, L - m.droite]);
   d3.select("#courbes").selectAll("svg")
     .data(races)
-    .join("svg")                  // un petit graphique par race
+    .join("svg")             
     .attr("width", L)
     .attr("height", H)
-    .each(function (race) {       // pour chacun :
+    .each(function (race) {     
       const svg = d3.select(this);
       svg.selectAll("*").remove();
       const serie = annees.map(a => ({ annee: a, nb: parRace.get(race)?.get(a) || 0 }));

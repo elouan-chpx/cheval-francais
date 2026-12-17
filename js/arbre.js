@@ -18,7 +18,7 @@ function dessinerArbre(pedigrees){
         d3.tree().size([620, 770])(racine);
         const nbFois = d3.rollup(racine.descendants(), v => v.length, d => d.data.id);
         racine.each(d => {
-            d.repete = nbFois.get(d.data.id) > 1;   // true ou false
+            d.repete = nbFois.get(d.data.id) > 1; 
         });
         svg.selectAll("*").remove();
         const g = svg.append("g").attr("transform", "translate(190,0)");
@@ -37,7 +37,7 @@ function dessinerArbre(pedigrees){
         noeuds.append("text").attr("dominant-baseline","middle").attr("font-weight",d=>d.repete ? "bold":"normal").text(d => d.data.nom).attr("x", d => d.children ? 0 : 12).attr("y", d => d.children ? 15 : 0); //avant on avait le texte des derniers noeuds de l'arbre qui se recouvraient donc j'ai choisi de le mettre à droite des derniers noeuds
   }
   const cases = d3.select("#legendeArbre").selectAll("span")
-  .data(couleurRace.domain())        // les noms des races
+  .data(couleurRace.domain())       
   .join("span").attr("class", "case");
     cases.append("span").attr("class", "carre").style("background", r => couleurRace(r));
     cases.append("span").text(r => r);

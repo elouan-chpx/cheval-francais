@@ -14,11 +14,11 @@ function dessinerRobes(robes){
         "Pie alezan": "pie_alezan", "Pie bai": "pie_alezan"
     };
     svg.append("defs").selectAll("pattern")
-  .data([...new Set(Object.values(images))])   // un motif par image
+  .data([...new Set(Object.values(images))])
   .join("pattern")
   .attr("id", nom => "motif-" + nom)
   .attr("patternUnits", "userSpaceOnUse")
-  .attr("width", LC).attr("height", HL)        // un cheval = 34 px = 5 %
+  .attr("width", LC).attr("height", HL)
   .append("image")
   .attr("href", nom => "img/" + nom + ".svg")
   .attr("width", LC).attr("height", 36);
