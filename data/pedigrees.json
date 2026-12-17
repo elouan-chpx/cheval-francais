@@ -1,0 +1,4106 @@
+{
+  "Eden Rock de Savigny": {
+    "id": "6ey9B9qvSU_HpR9ZvoBJIQ",
+    "nom": "EDEN ROCK DE SAVIGNY",
+    "race": "Selle Francais",
+    "sexe": "Femelle",
+    "annee_naissance": 2014,
+    "generation": 0,
+    "pere": {
+      "id": "Q_TfZ8iLQ_GSNRoEx74Tlw",
+      "nom": "ROCK'N ROLL SEMILLY",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 2005,
+      "generation": 1,
+      "pere": {
+        "id": "f5nxDVJFT_SIM8Kg7Kk6lQ",
+        "nom": "DIAMANT DE SEMILLY",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1991,
+        "generation": 2,
+        "pere": {
+          "id": "lM_HlDqRTPSCY80aMT_MJQ",
+          "nom": "LE TOT DE SEMILLY",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1977,
+          "generation": 3,
+          "pere": {
+            "id": "KEYppv9JQM_lc4uGOIyrxA",
+            "nom": "GRAND VENEUR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1972,
+            "generation": 4
+          },
+          "mere": {
+            "id": "aL1edAEoThuRoM2FaKsDvw",
+            "nom": "VENUE DU TOT",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "wklpktHXSaq9xTMPoksUhA",
+          "nom": "VENISE DES CRESLES",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1987,
+          "generation": 3,
+          "pere": {
+            "id": "MDKG8yJxQi6XKwhB51ZnDg",
+            "nom": "ELF III",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1970,
+            "generation": 4
+          },
+          "mere": {
+            "id": "xsJeitgySh6YPC2Ibxzm7A",
+            "nom": "MISS DES CRESLES",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1978,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "DIF7QJkxT9GpUgK7wGZlZw",
+        "nom": "LA MARE",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1999,
+        "generation": 2,
+        "pere": {
+          "id": "P5BEGI53R_ed_onNVOLAEg",
+          "nom": "APACHE D'ADRIERS",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1988,
+          "generation": 3,
+          "pere": {
+            "id": "GLQVrjNaQ7W7A5ank2o4TA",
+            "nom": "DOUBLE ESPOIR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "CkKAM8wFSuas91yaHvEeRQ",
+            "nom": "JOYEUSE DE CHOISY",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1975,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "3Nd8cqB_QTOkU_WrnqC67Q",
+          "nom": "ORIELE DE LA MARE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1980,
+          "generation": 3,
+          "pere": {
+            "id": "pFyGpkugQhqWcWBgkgg9Qg",
+            "nom": "URIEL",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1964,
+            "generation": 4
+          },
+          "mere": {
+            "id": "OwBIRI_7Q3KpYjzo5ezABA",
+            "nom": "GOELETTE B",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1972,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "tYKjxRerTm2hTkb7IFPqIQ",
+      "nom": "LUTINE DE SAVIGNY",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1999,
+      "generation": 1,
+      "pere": {
+        "id": "pkaqlYz_TyaukxxvadIb_g",
+        "nom": "CALYPSO D'HERBIERS",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1990,
+        "generation": 2,
+        "pere": {
+          "id": "5MV5JxfCTUuBySuy4mSCXA",
+          "nom": "HURLEVENT",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1973,
+          "generation": 3,
+          "pere": {
+            "id": "JcpsF0ZFTv6F_DhUmna93Q",
+            "nom": "AMOUR DU BOIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "3xEI7q1_R12mlTyLGoubZg",
+            "nom": "TULIPE C",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "J6ahObjtRaeTmZ2KBcnTRw",
+          "nom": "NIOBE D'ORVAULT",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "GLQVrjNaQ7W7A5ank2o4TA",
+            "nom": "DOUBLE ESPOIR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "VDiT9d04TCmCmt7_4pBdkQ",
+            "nom": "PREMIERE MAIN",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "UK5vk_j2QJqeRZZwlncpqA",
+        "nom": "RAVADJA",
+        "race": "Anglo-Arabe",
+        "sexe": "Femelle",
+        "annee_naissance": 1983,
+        "generation": 2,
+        "pere": {
+          "id": "_5N2Ew54SG_gapjdieZ0oA",
+          "nom": "ARLEQUIN",
+          "race": "*Anglo-Arabe*",
+          "sexe": "Male",
+          "annee_naissance": 1963,
+          "generation": 3,
+          "pere": {
+            "id": "7EyPhdNOTdapNssQqV0YoQ",
+            "nom": "MASSONDO",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Male",
+            "annee_naissance": 1955,
+            "generation": 4
+          },
+          "mere": {
+            "id": "VK3gyVrbRLaBOKNVtrdqoA",
+            "nom": "NUIT BLEUE",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Femelle",
+            "annee_naissance": 1955,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "mjE5_xi6TnWwhUl7E9ulyw",
+          "nom": "PAELLA I",
+          "race": "Anglo-Arabe",
+          "sexe": "Femelle",
+          "annee_naissance": 1970,
+          "generation": 3,
+          "pere": {
+            "id": "Rry1f_UIR4uCniBY_RbYNQ",
+            "nom": "FONTENOI",
+            "race": "Anglo-Arabe",
+            "sexe": "Male",
+            "annee_naissance": 1963,
+            "generation": 4
+          },
+          "mere": {
+            "id": "BgNR_e2YThy_8ELGSLyLbQ",
+            "nom": "PELLA",
+            "race": "Anglo-Arabe",
+            "sexe": "Femelle",
+            "annee_naissance": 1959,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Dobra MF": {
+    "id": "Y3YDIl9KSr6JaHZuI7bcuA",
+    "nom": "DOBRA MF",
+    "race": "Selle Francais",
+    "sexe": "Femelle",
+    "annee_naissance": 2013,
+    "generation": 0,
+    "pere": {
+      "id": "IS1LXqaMQAa1MppayAV1Bg",
+      "nom": "JARNAC",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1997,
+      "generation": 1,
+      "pere": {
+        "id": "hE6N_Ld8Q9iPToOTi6gNhA",
+        "nom": "RYON D'ANZEX",
+        "race": "Anglo-Arabe",
+        "sexe": "Male",
+        "annee_naissance": 1983,
+        "generation": 2,
+        "pere": {
+          "id": "7EyPhdNOTdapNssQqV0YoQ",
+          "nom": "MASSONDO",
+          "race": "*Anglo-Arabe*",
+          "sexe": "Male",
+          "annee_naissance": 1955,
+          "generation": 3,
+          "pere": {
+            "id": "etrrY_L_TnCtx089HLGksw",
+            "nom": "MARDOCHEE",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "iXlzspc_Q6qJwV_pkOEY_w",
+            "nom": "DUCHESSE",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Femelle",
+            "annee_naissance": 1950,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "Tyx9HC8STUqGBpuuWQG1zw",
+          "nom": "HERA B",
+          "race": "Anglo-Arabe",
+          "sexe": "Femelle",
+          "annee_naissance": 1973,
+          "generation": 3,
+          "pere": {
+            "id": "ZQJvACDrTZ6ZTdkhbqAvfQ",
+            "nom": "DANDY DU VERGER",
+            "race": "Anglo-Arabe",
+            "sexe": "Male",
+            "annee_naissance": 1967,
+            "generation": 4
+          },
+          "mere": {
+            "id": "DHyUHoWYRhuYxgjaansYfA",
+            "nom": "CASBAH",
+            "race": "Anglo-Arabe",
+            "sexe": "Femelle",
+            "annee_naissance": 1968,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "cpqka_trRkyX4TjPCYlYdg",
+        "nom": "VIC DU VASS",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1987,
+        "generation": 2,
+        "pere": {
+          "id": "90l5TMPSRUGtV_cjp3HDTA",
+          "nom": "J'T'ADORE",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "ypb5jO7HSiGgJG4CAodCQA",
+            "nom": "BRILLOSO",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1967,
+            "generation": 4
+          },
+          "mere": {
+            "id": "uxbuvO1TTuufQz7mLGDj5w",
+            "nom": "EGLANTINE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1970,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "TOlmPelqS32REy1KgMbbmg",
+          "nom": "NASARDE DU CELLIER",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "GLQVrjNaQ7W7A5ank2o4TA",
+            "nom": "DOUBLE ESPOIR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "0m4G4hvcRmWkLRCfiE8FYw",
+            "nom": "URSELLA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1964,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "ulirJpdQTmaF7LPCU3yE7Q",
+      "nom": "LASIA DE JUPEAU",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1999,
+      "generation": 1,
+      "pere": {
+        "id": "51sIn4rmTCyh6mdpEZJ43Q",
+        "nom": "CAUCALIS",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1990,
+        "generation": 2,
+        "pere": {
+          "id": "cIO7hk58RpisNBI560y_Sw",
+          "nom": "ROX DE LA TOUCHE",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1983,
+          "generation": 3,
+          "pere": {
+            "id": "bZu6jf5OTQqeGP0mUgECaw",
+            "nom": "LORD GORDON",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1977,
+            "generation": 4
+          },
+          "mere": {
+            "id": "cW9pxZLuTM_1EDKSQPnYaA",
+            "nom": "L'AUPEZERIE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1977,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "YFE6bKnsS2iqHh6YpsngtA",
+          "nom": "LOIDIE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1977,
+          "generation": 3,
+          "pere": {
+            "id": "1m0pbsWZRua8UIEE61WuNQ",
+            "nom": "GERONIMO D",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1972,
+            "generation": 4
+          },
+          "mere": {
+            "id": "NR6zIkhWQX2XxD_QDVLpFw",
+            "nom": "KERMESSE DU MADON",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1954,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "oXnn3FXiQMKbbgd1UYXSJA",
+        "nom": "TAKINE DE PAULSTRA",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1985,
+        "generation": 2,
+        "pere": {
+          "id": "jO4kpEMDTxeBpKZ5BtRrHg",
+          "nom": "KAOLIN DE LYRE",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1976,
+          "generation": 3,
+          "pere": {
+            "id": "m16YECw_RY2dAUOSn_ZZuw",
+            "nom": "NIGHT AND DAY",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1957,
+            "generation": 4
+          },
+          "mere": {
+            "id": "y_WAvXTpSFyl9xTCkeVfMw",
+            "nom": "URGANDE DE LYRE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1964,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "fhkXDA9BRN2lDEeuT2O8BA",
+          "nom": "JAVOTE DE PAULSTRA",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "MPPTeyuhQpeB0pydY57gvw",
+            "nom": "ALME",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "V90tJFx2SBacr_IWdFFysg",
+            "nom": "ETOLE DEPAULSTRA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1970,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Un Igor du Bois": {
+    "id": "k6_QezcdQB__VKjhP24_uA",
+    "nom": "UN IGOR DU BOIS",
+    "race": "Selle Francais Section B",
+    "sexe": "Hongre",
+    "annee_naissance": 2008,
+    "generation": 0,
+    "pere": {
+      "id": "wKBNu07QTl6GbqLANiefMw",
+      "nom": "IGOR DES FONTENIS",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1996,
+      "generation": 1,
+      "pere": {
+        "id": "dE_o1gvrTOaxLQ7tqy0Y1Q",
+        "nom": "BLEU BLANC ROUGE II",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1989,
+        "generation": 2,
+        "pere": {
+          "id": "I1RVRVXKTyWxmJK8WEUlNg",
+          "nom": "QUALISCO III",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1982,
+          "generation": 3,
+          "pere": {
+            "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+            "nom": "JALISCO B",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "iyglda1PR3i2WgijeSr5nA",
+            "nom": "GIRALDA B",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1972,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "xwyRAYtWTFeb_0XdNfccPA",
+          "nom": "MINE ROUGE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1978,
+          "generation": 3,
+          "pere": {
+            "id": "pFyGpkugQhqWcWBgkgg9Qg",
+            "nom": "URIEL",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1964,
+            "generation": 4
+          },
+          "mere": {
+            "id": "MGTAjPLJRuKq7XF9vJRwsA",
+            "nom": "VERBOISE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "KNwKY5wuS6WAEInjsOyktQ",
+        "nom": "BIRDY DES FONTENIS",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1989,
+        "generation": 2,
+        "pere": {
+          "id": "KEYppv9JQM_lc4uGOIyrxA",
+          "nom": "GRAND VENEUR",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1972,
+          "generation": 3,
+          "pere": {
+            "id": "JcpsF0ZFTv6F_DhUmna93Q",
+            "nom": "AMOUR DU BOIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "uKbggK6nTQetm_k2Eiy50Q",
+            "nom": "TANAGRA G",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "XVlS0bnkRZGWVSFRPW0yoQ",
+          "nom": "NOBLESSE DU MANOIR III",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "MDKG8yJxQi6XKwhB51ZnDg",
+            "nom": "ELF III",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1970,
+            "generation": 4
+          },
+          "mere": {
+            "id": "xjCT4t8NRJu__8EOswBuig",
+            "nom": "CAMERA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1968,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "4YJO2Vi_RJuvbgO_ErgQ3Q",
+      "nom": "LUISIANA LADY (GBR)",
+      "race": "Pur Sang",
+      "sexe": "Femelle",
+      "annee_naissance": 1995,
+      "generation": 1,
+      "pere": {
+        "id": "ji79DEd6QTaPi0mgU_S8wg",
+        "nom": "UNFUWAIN (USA)",
+        "race": "Pur Sang",
+        "sexe": "Male",
+        "annee_naissance": 1985,
+        "generation": 2,
+        "pere": {
+          "id": "WpMMrUoaQNGQxDlDh7HP1Q",
+          "nom": "NORTHERN DANCER (CAN)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1961,
+          "generation": 3,
+          "pere": {
+            "id": "BIHYRMz8Rpyg27CWRD1FaQ",
+            "nom": "NEARCTIC (CAN)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1954,
+            "generation": 4
+          },
+          "mere": {
+            "id": "_W7ZCjGdT46XAvTbWipxYg",
+            "nom": "NATALMA (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1957,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "G9HXlMQ3SFaafIuKNhJc_Q",
+          "nom": "HEIGHT OF FASHION",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "DhT69JarRmqPzsVyRj7Ecw",
+            "nom": "BUSTINO (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1971,
+            "generation": 4
+          },
+          "mere": {
+            "id": "M8y7tmRkQ7q1yxVBHIOZoQ",
+            "nom": "HIGHCLERE (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1971,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "JC_h1gD6S1ejcqsnSE41pQ",
+        "nom": "EVER WELCOME (GBR)",
+        "race": "Pur Sang",
+        "sexe": "Femelle",
+        "annee_naissance": 1985,
+        "generation": 2,
+        "pere": {
+          "id": "ohC8pn5hTxav2cLKVQSfsQ",
+          "nom": "BE MY GUEST (USA)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1974,
+          "generation": 3,
+          "pere": {
+            "id": "WpMMrUoaQNGQxDlDh7HP1Q",
+            "nom": "NORTHERN DANCER (CAN)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1961,
+            "generation": 4
+          },
+          "mere": {
+            "id": "VftWqJc_S26kV2kRYdySXw",
+            "nom": "WHAT A TREAT (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1962,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "kkQnni2wRa63E7ESKjEGVg",
+          "nom": "GHAIYA (USA)",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1980,
+          "generation": 3,
+          "pere": {
+            "id": "diIyNG2ZTQei799CyFffgA",
+            "nom": "ALLEGED (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1974,
+            "generation": 4
+          },
+          "mere": {
+            "id": "zw6mbDFLT2irc8QGiSjlqQ",
+            "nom": "PROUD PATTIE (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1972,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Flicka du Jardin": {
+    "id": "Ju5ikLwhQ2a3h4gtBqz49w",
+    "nom": "FLICKA DU JARDIN",
+    "race": "Selle Francais",
+    "sexe": "Femelle",
+    "annee_naissance": 2015,
+    "generation": 0,
+    "pere": {
+      "id": "wINtqtlJRBa722BxODcdvQ",
+      "nom": "VINCY DU GUE",
+      "race": "Selle Francais",
+      "sexe": "Hongre",
+      "annee_naissance": 2009,
+      "generation": 1,
+      "pere": {
+        "id": "AKt2kSqlRGiC2ebbYCpcvQ",
+        "nom": "ADELFOS (BRA)",
+        "race": "Selle Etranger (Fact.sf)",
+        "sexe": "Male",
+        "annee_naissance": 1983,
+        "generation": 2,
+        "pere": {
+          "id": "xsqKsM2CT2Kak8UZprf2jQ",
+          "nom": "ATHLET (DEU)",
+          "race": "Hannoveraner",
+          "sexe": "Male",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "MPPTeyuhQpeB0pydY57gvw",
+            "nom": "ALME",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "qASlhKhLSl6zgD9OH3T_8A",
+            "nom": "GOLFAMT",
+            "race": "Hannoveraner",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "7m3FW1K6Tq_XxZUFOwsolQ",
+          "nom": "CONDINA",
+          "race": "Cheval De Selle Etranger",
+          "sexe": "Femelle",
+          "generation": 3,
+          "pere": {
+            "id": "m7i9K6GgTb6_aPadE9IIxQ",
+            "nom": "CALETTO (DEU)",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "xlOiRdfZQj6VdiF_nb5Lmg",
+            "nom": "L MICHAELA",
+            "race": "Cheval De Selle Etranger",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "JTpedpQ2QGOBPBTKW7S93g",
+        "nom": "SCARLETTE DU GUE",
+        "race": "Selle Francais Section B",
+        "sexe": "Femelle",
+        "annee_naissance": 2006,
+        "generation": 2,
+        "pere": {
+          "id": "zpXnXIn5S06Hvl8WBPZfTg",
+          "nom": "QUAPRICE BOIMARGOT QUINCY (DEU)",
+          "race": "Holsteiner Warmblut",
+          "sexe": "Male",
+          "annee_naissance": 1998,
+          "generation": 3,
+          "pere": {
+            "id": "iOwG2ek_Q_KBWvVPlvFQ4w",
+            "nom": "QUIDAM DE REVEL",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1982,
+            "generation": 4
+          },
+          "mere": {
+            "id": "y8f9mz8zSrCn6XFmUn3nGg",
+            "nom": "WELLA I (DEU)",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Femelle",
+            "annee_naissance": 1984,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "i5iSQwZoSVWwKLk_jdwikg",
+          "nom": "PIN UP DU GUE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 2003,
+          "generation": 3,
+          "pere": {
+            "id": "9RsUoClfSA_ia1cg6boeEA",
+            "nom": "QUAT'SOUS",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1982,
+            "generation": 4
+          },
+          "mere": {
+            "id": "pv0B_PHWT9GNOnOKmDjHFQ",
+            "nom": "CLIO DE SEDE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1990,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "MeTy7sY4ReK1L4uLpl0Qpw",
+      "nom": "VARO QUITO",
+      "race": "Selle Francais",
+      "sexe": "Femelle",
+      "annee_naissance": 2009,
+      "generation": 1,
+      "pere": {
+        "id": "pfEayViDTQ6sLVYq9KmfWg",
+        "nom": "CALVARO (DEU)",
+        "race": "Holsteiner Warmblut",
+        "sexe": "Male",
+        "annee_naissance": 1987,
+        "generation": 2,
+        "pere": {
+          "id": "m7i9K6GgTb6_aPadE9IIxQ",
+          "nom": "CALETTO (DEU)",
+          "race": "Holsteiner Warmblut",
+          "sexe": "Male",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "0Zkgl9FfTdqf3PWliQwQcA",
+            "nom": "COR DE LA BRYERE",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1968,
+            "generation": 4
+          },
+          "mere": {
+            "id": "TuKIuGdNRg_d7GE3A_FNaA",
+            "nom": "DEKA",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "y4Cj6my6SHq_v5aZDuKVZg",
+          "nom": "RIXA",
+          "race": "Holsteiner Warmblut",
+          "sexe": "Femelle",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "lUK9nv60S4Oq0Hccb1_RRw",
+            "nom": "CAPITOL I (DEU)",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "LPW4dhn2Sb2H8apvnemv4g",
+            "nom": "FELICITAS",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Femelle",
+            "annee_naissance": 1969,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "yfDVBDVgQMKhHxdelLDPrg",
+        "nom": "GOLDEN DE KREISKER",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1994,
+        "generation": 2,
+        "pere": {
+          "id": "_vHLFRntQ5mbujckQFij_Q",
+          "nom": "QUITO DE BAUSSY",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1982,
+          "generation": 3,
+          "pere": {
+            "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+            "nom": "JALISCO B",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "YMxml9SaSP6spEoEFgPR2w",
+            "nom": "URGANDE B",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1964,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "11pFXYfOS56IHwC5HxrATA",
+          "nom": "SCALA ROUGE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1984,
+          "generation": 3,
+          "pere": {
+            "id": "cIplDYydRJ63TjkiwzAIFw",
+            "nom": "GALOUBET A",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1972,
+            "generation": 4
+          },
+          "mere": {
+            "id": "C_4K50T3TQ6OH_j5khVtkA",
+            "nom": "AUREOLE DE TUPOT",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1966,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Vagualam Rampanaise": {
+    "id": "tYR1kc7rSzmY2QaJbAL2lg",
+    "nom": "VAGUALAM RAMPANAISE",
+    "race": "Selle Francais",
+    "sexe": "Femelle",
+    "annee_naissance": 2009,
+    "generation": 0,
+    "pere": {
+      "id": "rFhqeOMyTx_hDvx_b6mKhQ",
+      "nom": "NOTRESTAR DELA NUTRIA (MEX)",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 2001,
+      "generation": 1,
+      "pere": {
+        "id": "cntccQ5bQhSUdcn41_bOyQ",
+        "nom": "QUICK STAR",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1982,
+        "generation": 2,
+        "pere": {
+          "id": "cIplDYydRJ63TjkiwzAIFw",
+          "nom": "GALOUBET A",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1972,
+          "generation": 3,
+          "pere": {
+            "id": "MPPTeyuhQpeB0pydY57gvw",
+            "nom": "ALME",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "YxvffRdLTRqSRpXzXxEJ0w",
+            "nom": "VITI",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "X6xSO_HQR0WIf__99e7TAg",
+          "nom": "STELLA",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1962,
+          "generation": 3,
+          "pere": {
+            "id": "tSPPiwv7Sq2KpIUVl62IXg",
+            "nom": "NITHARD",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Male",
+            "annee_naissance": 1948,
+            "generation": 4
+          },
+          "mere": {
+            "id": "U8nOlf7tRS_RtFZo7vIfSg",
+            "nom": "FLORA",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1948,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "Ggt6WqEfR4KwQBuaqdlU2Q",
+        "nom": "FRIVOLE DE ROLL",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1993,
+        "generation": 2,
+        "pere": {
+          "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+          "nom": "JALISCO B",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "MPPTeyuhQpeB0pydY57gvw",
+            "nom": "ALME",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "X0KALPt6SZmgw7n_yNoAIw",
+            "nom": "TANAGRA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "9R6AAKwjTMS5WPJqFo_dJg",
+          "nom": "VENIX DE ROLLENCOU",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1987,
+          "generation": 3,
+          "pere": {
+            "id": "Gn_GtZedT92w81cuQm_yXQ",
+            "nom": "DIABLEUR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "mQ1FenmETPWaJRJGQY1i1g",
+            "nom": "TAQUINERIE",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1973,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "cyftd9_nR6S8q0eMNdssCA",
+      "nom": "JIKIE DE LA DAGUE",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1997,
+      "generation": 1,
+      "pere": {
+        "id": "ZgcCjrZqQKS863GwN3cvuw",
+        "nom": "KING'S ROAD",
+        "race": "Pur Sang",
+        "sexe": "Male",
+        "annee_naissance": 1976,
+        "generation": 2,
+        "pere": {
+          "id": "EEZRgkv2S6O0y4E62LkHIQ",
+          "nom": "CADMUS (GBR)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1963,
+          "generation": 3,
+          "pere": {
+            "id": "8i50jgUoTBGwfHRKbx7VeA",
+            "nom": "SUPREME COURT (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1948,
+            "generation": 4
+          },
+          "mere": {
+            "id": "YKZMZWqhTEyXA5gbgdWa5A",
+            "nom": "COVERT SIDE (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1958,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "5y4A6He0S8SXV9m6c33Xlw",
+          "nom": "TRIESTE",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1965,
+          "generation": 3,
+          "pere": {
+            "id": "Z2gK64asTjy_CdJVANyUrg",
+            "nom": "DAN CUPID (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1956,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ayoyN4CJRhSOHdoHYdoQ4A",
+            "nom": "TYRE",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1958,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "EhgawtHhQpKbjdJMKMqWLg",
+        "nom": "MAGESTUEUSE",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1978,
+        "generation": 2,
+        "pere": {
+          "id": "lx4OoNRZSRWdrEFKKu7h6g",
+          "nom": "FEND L'AIR",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1971,
+          "generation": 3,
+          "pere": {
+            "id": "JcpsF0ZFTv6F_DhUmna93Q",
+            "nom": "AMOUR DU BOIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "RuZDqEFhRBaCtXq7odE_Hg",
+            "nom": "MAGALI",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1956,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "XQaaII4YTsqXHdFe1ObfZg",
+          "nom": "BALSAMINE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1967,
+          "generation": 3,
+          "pere": {
+            "id": "QauO7h3MRYW5qE_qrRHS_g",
+            "nom": "IBRAHIM",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1952,
+            "generation": 4
+          },
+          "mere": {
+            "id": "EXBibGUNQR6YU0X_RpKcLg",
+            "nom": "REVEUSE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1961,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Alexandros": {
+    "id": "OEMNfBlARDylZErI_Bqntw",
+    "nom": "ALEXANDROS",
+    "race": "Selle Francais",
+    "sexe": "Hongre",
+    "annee_naissance": 2010,
+    "generation": 0,
+    "pere": {
+      "id": "mUpFbCaFRY6tDY4eYgzETA",
+      "nom": "LANDO (DNK)",
+      "race": "Danish Warmblood",
+      "sexe": "Male",
+      "annee_naissance": 1988,
+      "generation": 1,
+      "pere": {
+        "id": "tOW9S7wbS7qMEFWgWm4aOw",
+        "nom": "LANCIER",
+        "race": "Holsteiner Warmblut",
+        "sexe": "Male",
+        "generation": 2,
+        "pere": {
+          "id": "kxNjayIYR_aEY_zpC8hldg",
+          "nom": "LANDGRAF I (DEU)",
+          "race": "Holsteiner Warmblut",
+          "sexe": "Male",
+          "annee_naissance": 1966,
+          "generation": 3,
+          "pere": {
+            "id": "Hvi_cq06Tmuqj12_Q_SIwA",
+            "nom": "LADYKILLER (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1961,
+            "generation": 4
+          },
+          "mere": {
+            "id": "62agOY0_QfO3_jxwfEdr4w",
+            "nom": "WARTHBURG",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "wseFyGbITfC3ginh1xAXRg",
+          "nom": "ESMARIN",
+          "race": "Cheval De Selle Etranger",
+          "sexe": "Femelle",
+          "generation": 3,
+          "pere": {
+            "id": "0vmSfjm6S_ey_JEXNVA_aA",
+            "nom": "WAHNFRIED",
+            "race": "Cheval De Selle Etranger",
+            "sexe": "Male",
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "uVeLxlnqQrKdgjI0UpVb5w",
+        "nom": "SILVIA",
+        "race": "Cheval De Selle Etranger",
+        "sexe": "Femelle",
+        "generation": 2,
+        "pere": {
+          "id": "IVHDnv98SNO1VmqnVOaqtQ",
+          "nom": "RAIMONDO (DNK)",
+          "race": "Cheval De Selle Etranger",
+          "sexe": "Male",
+          "generation": 3,
+          "pere": {
+            "id": "2k_kfAoARkaHib0VOwJmsg",
+            "nom": "RAMIRO (DEU)",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Male",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "uF5ni6HrRJWvy2Uu8gBk6Q",
+          "nom": "SONITA",
+          "race": "Cheval De Selle Etranger",
+          "sexe": "Femelle",
+          "generation": 3,
+          "pere": {
+            "id": "kmOeAw24RK_QNRZ_1mXckg",
+            "nom": "MARCELLUS (SWE)",
+            "race": "Cheval De Selle Etranger",
+            "sexe": "Male",
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "KaEdVdVQR9GH_tDPUZH5RQ",
+      "nom": "PETUNIA DU REVERDY",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 2003,
+      "generation": 1,
+      "pere": {
+        "id": "iOwG2ek_Q_KBWvVPlvFQ4w",
+        "nom": "QUIDAM DE REVEL",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1982,
+        "generation": 2,
+        "pere": {
+          "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+          "nom": "JALISCO B",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "MPPTeyuhQpeB0pydY57gvw",
+            "nom": "ALME",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "X0KALPt6SZmgw7n_yNoAIw",
+            "nom": "TANAGRA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "nNd_xNbeT9KXFvvbYBfmeA",
+          "nom": "DIRKA",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1969,
+          "generation": 3,
+          "pere": {
+            "id": "HRi0yi2OR66X2zKLDrcrew",
+            "nom": "NANKIN",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1957,
+            "generation": 4
+          },
+          "mere": {
+            "id": "IX65GbzKShGpjHLq6JtzdQ",
+            "nom": "ONDINE DE BAUGY",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1958,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "cpqka_trRkyX4TjPCYlYdg",
+        "nom": "VIC DU VASS",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1987,
+        "generation": 2,
+        "pere": {
+          "id": "90l5TMPSRUGtV_cjp3HDTA",
+          "nom": "J'T'ADORE",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "ypb5jO7HSiGgJG4CAodCQA",
+            "nom": "BRILLOSO",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1967,
+            "generation": 4
+          },
+          "mere": {
+            "id": "uxbuvO1TTuufQz7mLGDj5w",
+            "nom": "EGLANTINE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1970,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "TOlmPelqS32REy1KgMbbmg",
+          "nom": "NASARDE DU CELLIER",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1979,
+          "generation": 3,
+          "pere": {
+            "id": "GLQVrjNaQ7W7A5ank2o4TA",
+            "nom": "DOUBLE ESPOIR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "0m4G4hvcRmWkLRCfiE8FYw",
+            "nom": "URSELLA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1964,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Canter des Claux": {
+    "id": "8dPihDjHQY_VQFO1_xXtFw",
+    "nom": "CANTER DES CLAUX",
+    "race": "Selle Francais",
+    "sexe": "Hongre",
+    "annee_naissance": 2012,
+    "generation": 0,
+    "pere": {
+      "id": "woH_33LQRr6I1fBphpJr6Q",
+      "nom": "STORMY DE SIVRY",
+      "race": "Selle Francais Section B",
+      "sexe": "Male",
+      "annee_naissance": 2006,
+      "generation": 1,
+      "pere": {
+        "id": "xg9ZmOpcQsavpkYsVAJqHQ",
+        "nom": "QUITE CAPITOL (DEU)",
+        "race": "Holsteiner Warmblut",
+        "sexe": "Male",
+        "annee_naissance": 1999,
+        "generation": 2,
+        "pere": {
+          "id": "iOwG2ek_Q_KBWvVPlvFQ4w",
+          "nom": "QUIDAM DE REVEL",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1982,
+          "generation": 3,
+          "pere": {
+            "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+            "nom": "JALISCO B",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "nNd_xNbeT9KXFvvbYBfmeA",
+            "nom": "DIRKA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1969,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "eKE3zzxLQmCFTT_BTZimog",
+          "nom": "U CAPITOLA",
+          "race": "Holsteiner Warmblut",
+          "sexe": "Femelle",
+          "annee_naissance": 1982,
+          "generation": 3,
+          "pere": {
+            "id": "NxM_83vVRi63fSqTmYyzug",
+            "nom": "CAPITANO",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Male",
+            "annee_naissance": 1968,
+            "generation": 4
+          },
+          "mere": {
+            "id": "taK4ooZiTUaa_fyP5AUphg",
+            "nom": "FOLIA",
+            "race": "Holsteiner Warmblut",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "agRDDRnsT5m7tZlQMr8dZw",
+        "nom": "IZARA DE SIVRY",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1996,
+        "generation": 2,
+        "pere": {
+          "id": "bWE350NTRweH_hmy8GIwlg",
+          "nom": "TRESOR DE CHEUX",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1985,
+          "generation": 3,
+          "pere": {
+            "id": "KEYppv9JQM_lc4uGOIyrxA",
+            "nom": "GRAND VENEUR",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1972,
+            "generation": 4
+          },
+          "mere": {
+            "id": "nTmSQaqlQ7G6lKZWdolx7g",
+            "nom": "COROLYS",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1968,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "kTroI5lfQ8_cFW6OJWOhwg",
+          "nom": "OKERA",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1980,
+          "generation": 3,
+          "pere": {
+            "id": "OY6IJFIiRXKnCIWagvncXg",
+            "nom": "ST BRENDAN (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1962,
+            "generation": 4
+          },
+          "mere": {
+            "id": "JNoW9_zkQ0qggxIpu54BOg",
+            "nom": "JESSICA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1975,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "9__GUUC1S6GY4cFXMB2i0g",
+      "nom": "GLAMOUR DE LOGERIE",
+      "race": "Anglo-Arabe",
+      "sexe": "Femelle",
+      "annee_naissance": 1994,
+      "generation": 1,
+      "pere": {
+        "id": "aqY64lKMTuGOpxMlB7QmWw",
+        "nom": "QUARTZ DE FRELY",
+        "race": "Anglo-Arabe",
+        "sexe": "Male",
+        "annee_naissance": 1982,
+        "generation": 2,
+        "pere": {
+          "id": "dwogkxgWQxWLjMu6Y3_G3A",
+          "nom": "VIDOC",
+          "race": "Anglo-Arabe",
+          "sexe": "Male",
+          "annee_naissance": 1969,
+          "generation": 3,
+          "pere": {
+            "id": "rV5D_ysoQpiYq2W54S2sSA",
+            "nom": "UNICOL'OR",
+            "race": "Anglo-Arabe",
+            "sexe": "Male",
+            "annee_naissance": 1964,
+            "generation": 4
+          },
+          "mere": {
+            "id": "sXA_xqTPTValdwlbSUirCQ",
+            "nom": "VALERIANE",
+            "race": "Anglo-Arabe",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "5NcOnurDQQCJSYWNA_krkA",
+          "nom": "ESTEVE",
+          "race": "*Anglo-Arabe Complement*",
+          "sexe": "Femelle",
+          "annee_naissance": 1970,
+          "generation": 3,
+          "pere": {
+            "id": "_5N2Ew54SG_gapjdieZ0oA",
+            "nom": "ARLEQUIN",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Male",
+            "annee_naissance": 1963,
+            "generation": 4
+          },
+          "mere": {
+            "id": "I185D3VUTgOG4hKfV272PQ",
+            "nom": "SYNTHESE",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1950,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "yVLdaM2gTAuoHhod8_8zUw",
+        "nom": "ROXANE DU TERTRE",
+        "race": "Anglo-Arabe",
+        "sexe": "Femelle",
+        "annee_naissance": 1983,
+        "generation": 2,
+        "pere": {
+          "id": "VNq9UwsoRTOYio2cLAMpow",
+          "nom": "ARCOL",
+          "race": "Anglo-Arabe",
+          "sexe": "Male",
+          "annee_naissance": 1977,
+          "generation": 3,
+          "pere": {
+            "id": "SilWRgLsQiuUhveTJ9kH3A",
+            "nom": "ORACLE",
+            "race": "Anglo-Arabe",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "KZvvWWYORu_72Gn29M7XPg",
+            "nom": "ETOILE DE PAQUES",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Femelle",
+            "annee_naissance": 1970,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "kMZTRmDeQQ2b9KajLh1o3g",
+          "nom": "PIPERMINT",
+          "race": "*Anglo-Arabe*",
+          "sexe": "Femelle",
+          "annee_naissance": 1970,
+          "generation": 3,
+          "pere": {
+            "id": "qDHBaLcdTPqI03BeRUNj7A",
+            "nom": "MIJANOU",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1958,
+            "generation": 4
+          },
+          "mere": {
+            "id": "MlyCZ_hnRRKvtpqwl1g53A",
+            "nom": "PIPERADE",
+            "race": "*Anglo-Arabe*",
+            "sexe": "Femelle",
+            "annee_naissance": 1957,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "G du Charme Neosto": {
+    "id": "B6K_Bst1Tlmeovxm1voakg",
+    "nom": "G DU CHARME NEOSTO",
+    "race": "Selle Francais",
+    "sexe": "Hongre",
+    "annee_naissance": 2016,
+    "generation": 0,
+    "pere": {
+      "id": "5ryxsQdcSeaUBT_9XV2meA",
+      "nom": "NEOFITO DE TUS",
+      "race": "Selle Francais Section A",
+      "sexe": "Hongre",
+      "annee_naissance": 2001,
+      "generation": 1,
+      "pere": {
+        "id": "VjpEgjc3SpOLzWdb4TTNjw",
+        "nom": "DUC DU MURIER",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1991,
+        "generation": 2,
+        "pere": {
+          "id": "GLQVrjNaQ7W7A5ank2o4TA",
+          "nom": "DOUBLE ESPOIR",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1969,
+          "generation": 3,
+          "pere": {
+            "id": "QauO7h3MRYW5qE_qrRHS_g",
+            "nom": "IBRAHIM",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1952,
+            "generation": 4
+          },
+          "mere": {
+            "id": "jNtYOXyNTc2lHGMI5HQ9Vg",
+            "nom": "QUATRIEME ESPOIR",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1960,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "kGQUnp36QwilPalyQBfM_A",
+          "nom": "TOSCANE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1985,
+          "generation": 3,
+          "pere": {
+            "id": "pFyGpkugQhqWcWBgkgg9Qg",
+            "nom": "URIEL",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1964,
+            "generation": 4
+          },
+          "mere": {
+            "id": "EyqVRPuVSsOoWBzLrGBzUQ",
+            "nom": "CAMARADE RAPIDE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1968,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "T3WKansmRlGNHHldU8c0Ww",
+        "nom": "JOY DE JAIPUR",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1997,
+        "generation": 2,
+        "pere": {
+          "id": "09XihOOWSIChvzopDK5eKw",
+          "nom": "PAPILLON ROUGE",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1981,
+          "generation": 3,
+          "pere": {
+            "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+            "nom": "JALISCO B",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "MGTAjPLJRuKq7XF9vJRwsA",
+            "nom": "VERBOISE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "YQTniuuFTTqBUaeWqcpGVw",
+          "nom": "ONYVA DU VAL",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1980,
+          "generation": 3,
+          "pere": {
+            "id": "_YTZGSbJQq_9kxKmNSdDow",
+            "nom": "DYNAMIQUE",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "TmkjnnyRQN6d3KKV7_s5uw",
+            "nom": "VESTA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "6J0HY_FYRvObZ42yF9a7nA",
+      "nom": "QUIRINE",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 2004,
+      "generation": 1,
+      "pere": {
+        "id": "Gdo_47dkQz6q6mWLtiZw5A",
+        "nom": "BARBARIAN",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1989,
+        "generation": 2,
+        "pere": {
+          "id": "QUx93x92RWWljnv6LYogSg",
+          "nom": "QUINIOU",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1982,
+          "generation": 3,
+          "pere": {
+            "id": "cIplDYydRJ63TjkiwzAIFw",
+            "nom": "GALOUBET A",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1972,
+            "generation": 4
+          },
+          "mere": {
+            "id": "EVa71OeuRU6iGqbF8g8R1Q",
+            "nom": "ELECTRE I",
+            "race": "Anglo-Arabe",
+            "sexe": "Femelle",
+            "annee_naissance": 1970,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "cW9pxZLuTM_1EDKSQPnYaA",
+          "nom": "L'AUPEZERIE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1977,
+          "generation": 3,
+          "pere": {
+            "id": "Udtlna1wTW_QutRIr3Q9gw",
+            "nom": "FANTAISISTE",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1971,
+            "generation": 4
+          },
+          "mere": {
+            "id": "sI2zSjMSTDmTFfKFUyEkpw",
+            "nom": "JOUVENCELLE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1953,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "ISqNJDnRSKOL5qQ_scqkWA",
+        "nom": "KALIXIA",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1998,
+        "generation": 2,
+        "pere": {
+          "id": "Edow4PbURD2yC2GD9LKNhQ",
+          "nom": "CABDULA DU TILLARD",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1990,
+          "generation": 3,
+          "pere": {
+            "id": "Vvo95N4jS8OyRAjSP7tjEA",
+            "nom": "ABDULLAH (CAN)",
+            "race": "Trakehner",
+            "sexe": "Male",
+            "annee_naissance": 1970,
+            "generation": 4
+          },
+          "mere": {
+            "id": "OaFc_M_gSnK7fBh1Hi7mfw",
+            "nom": "QUANAGRA",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1982,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "vabnKVdhTYaaq_3NIyp_lw",
+          "nom": "VEGA D'OLGY",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1987,
+          "generation": 3,
+          "pere": {
+            "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+            "nom": "JALISCO B",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "7_sTl4PTQliNCJEpqHxptw",
+            "nom": "IXIA C",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1974,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Vite Dit Colicherie": {
+    "id": "xtXjU5jTQP6JuO3y46pUlg",
+    "nom": "VITE DIT COLICHERIE",
+    "race": "Selle Francais",
+    "sexe": "Hongre",
+    "annee_naissance": 2009,
+    "generation": 0,
+    "pere": {
+      "id": "Z82XH16XRperaLNdgk8wlQ",
+      "nom": "ELIXIR DE MADAME",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1992,
+      "generation": 1,
+      "pere": {
+        "id": "Mb3bZiK_SYCBrIfk3a8jwg",
+        "nom": "LAUDANUM",
+        "race": "Pur Sang",
+        "sexe": "Male",
+        "annee_naissance": 1967,
+        "generation": 2,
+        "pere": {
+          "id": "2AJqwsk6Q5mQXKYS26r5qA",
+          "nom": "BORAN (GBR)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1960,
+          "generation": 3,
+          "pere": {
+            "id": "OhU6W2zjSn_1gOn88H1yXw",
+            "nom": "MOURNE",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1954,
+            "generation": 4
+          },
+          "mere": {
+            "id": "RxCCzQNHTVCU_9Q9wIAZVw",
+            "nom": "BETHORA",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1951,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "wp2xkFDCTMacEun8XGZ72A",
+          "nom": "MONTA BELLA",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1961,
+          "generation": 3,
+          "pere": {
+            "id": "jzr_kyjiRsmuNL2m_1PceA",
+            "nom": "MONTAVAL",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1953,
+            "generation": 4
+          },
+          "mere": {
+            "id": "5mNudz_OQmy1x_ftyj7zOA",
+            "nom": "CECROPIA",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1955,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "eYXiAweFRkSx1e3zLMhEYw",
+        "nom": "QOUICK DU BANNEY",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1982,
+        "generation": 2,
+        "pere": {
+          "id": "pFyGpkugQhqWcWBgkgg9Qg",
+          "nom": "URIEL",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1964,
+          "generation": 3,
+          "pere": {
+            "id": "HRi0yi2OR66X2zKLDrcrew",
+            "nom": "NANKIN",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1957,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ZHaaEXBRRd_rVFzj9OCKOA",
+            "nom": "JESABELLE DE BAUGY",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1953,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "Ecn_tGgtQdupVm68K5oxsA",
+          "nom": "FLORE DE L'ERDRE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1971,
+          "generation": 3,
+          "pere": {
+            "id": "rW9artI1Rfq8QLqjGIDyYg",
+            "nom": "POPOF",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1951,
+            "generation": 4
+          },
+          "mere": {
+            "id": "6nh_MRPzTg_KqoO8vwC9UQ",
+            "nom": "PICNIK",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1959,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "wgxiDEoPQDSX_eAlbKfCCQ",
+      "nom": "DEESSE DES PRES II",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1991,
+      "generation": 1,
+      "pere": {
+        "id": "8YD9Xi17TaSwAjX70kCkJw",
+        "nom": "RUBENS D'HELBY",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1983,
+        "generation": 2,
+        "pere": {
+          "id": "KEYppv9JQM_lc4uGOIyrxA",
+          "nom": "GRAND VENEUR",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1972,
+          "generation": 3,
+          "pere": {
+            "id": "JcpsF0ZFTv6F_DhUmna93Q",
+            "nom": "AMOUR DU BOIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "uKbggK6nTQetm_k2Eiy50Q",
+            "nom": "TANAGRA G",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "9rbYpfpZRKmnc8pl1xPnDA",
+          "nom": "GINA DU GRIPPOIS",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1972,
+          "generation": 3,
+          "pere": {
+            "id": "SFC1ar_2S2ei_8Cc9s8SJw",
+            "nom": "SURIOSO",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1962,
+            "generation": 4
+          },
+          "mere": {
+            "id": "UwuwtFmmTtmHzu0JEi9kMQ",
+            "nom": "SABA DU GRIPPOIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1962,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "QUiRP0hPTK61PW0olCJfkQ",
+        "nom": "PAROS II",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1981,
+        "generation": 2,
+        "pere": {
+          "id": "DlPqjuNQRFusQICORC7FAw",
+          "nom": "BILL DE VARFEUIL",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1967,
+          "generation": 3,
+          "pere": {
+            "id": "RWfXZTvtQemqtfWo6HLidA",
+            "nom": "MERSEBOURG",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1956,
+            "generation": 4
+          },
+          "mere": {
+            "id": "6_Bm1OuBR6Km_Q8hRnxLtA",
+            "nom": "KERMESSE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1954,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "CrYp1x07TOCan1Q5FvySXA",
+          "nom": "IASNY",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1974,
+          "generation": 3,
+          "pere": {
+            "id": "xyavUKY3Rm_yADL0jbiC6Q",
+            "nom": "TIGRE ROUGE",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1963,
+            "generation": 4
+          },
+          "mere": {
+            "id": "pIHHm0tiTz6iz99VO0Ib6g",
+            "nom": "PATELLINE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1959,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Jappeloup": {
+    "id": "HGWcGUsJSi_xrKCh3xx7QQ",
+    "nom": "JAPPELOUP",
+    "race": "Selle Francais Section A",
+    "sexe": "Male",
+    "annee_naissance": 1975,
+    "generation": 0,
+    "pere": {
+      "id": "9z3WJbwKS7ODmpwwFEKZsA",
+      "nom": "TYROL II",
+      "race": "Trotteur Francais",
+      "sexe": "Male",
+      "annee_naissance": 1963,
+      "generation": 1,
+      "pere": {
+        "id": "J4aQv56yR6mMTuQpmlK0eg",
+        "nom": "FEAL",
+        "race": "Trotteur Francais",
+        "sexe": "Male",
+        "annee_naissance": 1949,
+        "generation": 2,
+        "pere": {
+          "id": "nZL0lNtTTp6cYqjGCiyITA",
+          "nom": "KAIROS",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1932,
+          "generation": 3,
+          "pere": {
+            "id": "hmlZ4F5qTXCivVsvEZ11Mg",
+            "nom": "THE GREAT MC KINNEY (USA)",
+            "race": "Trotteur Etranger",
+            "sexe": "Male",
+            "annee_naissance": 1922,
+            "generation": 4
+          },
+          "mere": {
+            "id": "nfMeMvaIS_2EpCR3jai7xA",
+            "nom": "URANIE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1920,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "UWv0upsIQSK3pWQ1zLUOpQ",
+          "nom": "PASSAKA",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1937,
+          "generation": 3,
+          "pere": {
+            "id": "3fCkYYWsQHG7EMr6iKGBfA",
+            "nom": "TELEMAQUE V",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1919,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "hVolOtobStulL3KZ4U_ZHA",
+        "nom": "IDE PANACHE",
+        "race": "Trotteur Francais",
+        "sexe": "Femelle",
+        "annee_naissance": 1952,
+        "generation": 2,
+        "pere": {
+          "id": "wyf8dtblR36WfJ9AicL61w",
+          "nom": "TOTIRON",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1941,
+          "generation": 3
+        },
+        "mere": {
+          "id": "v8XDutrASw6ja9uK0t_x5w",
+          "nom": "SIDONIE PANACHE",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1940,
+          "generation": 3,
+          "pere": {
+            "id": "nt_iWsN_TMGvpugWzC6TgA",
+            "nom": "FOU DU ROI II",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1927,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "RX80pb7VQJq6ouyL18DgeQ",
+      "nom": "VENERABLE",
+      "race": "Pur Sang",
+      "sexe": "Femelle",
+      "annee_naissance": 1955,
+      "generation": 1,
+      "pere": {
+        "id": "kD6JIkl7S5attJjXAjcoUw",
+        "nom": "OURAL",
+        "race": "Pur Sang",
+        "sexe": "Male",
+        "annee_naissance": 1942,
+        "generation": 2,
+        "pere": {
+          "id": "mhIaBhjLQ5KrM1sRT8xnUQ",
+          "nom": "BALMORAL",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "generation": 3
+        },
+        "mere": {
+          "id": "COd4b1MtR_6yRZYaztEk7Q",
+          "nom": "SOURNOISE",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1930,
+          "generation": 3,
+          "pere": {
+            "id": "43PtJQ_fTLm2It7i_aUOtg",
+            "nom": "APELLE (ITA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1923,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "SSfj1UJBS2GV_mwb0eiq0g",
+        "nom": "VELOURS",
+        "race": "Pur Sang",
+        "sexe": "Femelle",
+        "annee_naissance": 1947,
+        "generation": 2,
+        "pere": {
+          "id": "ohPP_SqsSniymWrKyvwuhA",
+          "nom": "FOXLIGHT",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1935,
+          "generation": 3,
+          "pere": {
+            "id": "A1Nl8vYOSQ6VFDIOSlq7BQ",
+            "nom": "FOXHUNTER",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "generation": 4
+          },
+          "mere": {
+            "id": "YP3Vc8VMTfy4s_Ux5OXtDA",
+            "nom": "CHOUIA",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1925,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "tlO6f__eS_SZX8amzZUbPw",
+          "nom": "VITORIA",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1942,
+          "generation": 3,
+          "pere": {
+            "id": "GgypGZ4GSY28u6QgaDfvqw",
+            "nom": "RODOSTO",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Baloubet du Rouet": {
+    "id": "mmf9lA0XRfCMf8oQQ4d_LA",
+    "nom": "BALOUBET DU ROUET",
+    "race": "Selle Francais Section A",
+    "sexe": "Male",
+    "annee_naissance": 1989,
+    "generation": 0,
+    "pere": {
+      "id": "cIplDYydRJ63TjkiwzAIFw",
+      "nom": "GALOUBET A",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1972,
+      "generation": 1,
+      "pere": {
+        "id": "MPPTeyuhQpeB0pydY57gvw",
+        "nom": "ALME",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1966,
+        "generation": 2,
+        "pere": {
+          "id": "QauO7h3MRYW5qE_qrRHS_g",
+          "nom": "IBRAHIM",
+          "race": "Demi Sang",
+          "sexe": "Male",
+          "annee_naissance": 1952,
+          "generation": 3,
+          "pere": {
+            "id": "Gdhwyi8pRpOOmr1MxzGrdQ",
+            "nom": "THE LAST ORANGE",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ioCZ9dZcQByrCnqFR4iPcg",
+            "nom": "VAILLANTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1943,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "Syo9_hN9Rvy8lLEgBlud8A",
+          "nom": "GIRONDINE",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1950,
+          "generation": 3,
+          "pere": {
+            "id": "_Iwbjzf4SgufNnsMNI2AXw",
+            "nom": "ULTIMATE (IRL)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "u6psDHDAQpeZtYj4hIh3OQ",
+            "nom": "J'VINS MARS",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1931,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "YxvffRdLTRqSRpXzXxEJ0w",
+        "nom": "VITI",
+        "race": "Trotteur Francais",
+        "sexe": "Femelle",
+        "annee_naissance": 1965,
+        "generation": 2,
+        "pere": {
+          "id": "8BSgG_RKQOK9z_9Ox5m1aQ",
+          "nom": "NYSTAG",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1957,
+          "generation": 3,
+          "pere": {
+            "id": "xDr3r787T9ifMWI6T05q0w",
+            "nom": "ABNER",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1944,
+            "generation": 4
+          },
+          "mere": {
+            "id": "zsNjHnlKSGy6nEmpeRdWGQ",
+            "nom": "GUSTINE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1950,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "qTvSRUDyQbyNnYb1b8qcQA",
+          "nom": "IDA DE BOURGOIN",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1952,
+          "generation": 3,
+          "pere": {
+            "id": "erm8qEJORuKYNOi_lm5S_w",
+            "nom": "BOUM III",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1945,
+            "generation": 4
+          },
+          "mere": {
+            "id": "_0nem8_GQcG9uU0AlgI25Q",
+            "nom": "CHOUQUETTE DE BOURGOIN",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1946,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "EDhLv8h8Q0iw_xXbPuH7bw",
+      "nom": "MESANGE DU ROUET",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1978,
+      "generation": 1,
+      "pere": {
+        "id": "lCD6giyTQ56aI0aNbiLfzA",
+        "nom": "STARTER",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1962,
+        "generation": 2,
+        "pere": {
+          "id": "xFxb3L4WSxeky04uuS8lnA",
+          "nom": "RANTZAU",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1946,
+          "generation": 3,
+          "pere": {
+            "id": "ohPP_SqsSniymWrKyvwuhA",
+            "nom": "FOXLIGHT",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1935,
+            "generation": 4
+          },
+          "mere": {
+            "id": "NTboCYyqTpySyz_hp_jCqA",
+            "nom": "RANCUNE",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1940,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "n_TeZakmR12TQVCvS9mUXQ",
+          "nom": "KAIRONNAISE",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1954,
+          "generation": 3,
+          "pere": {
+            "id": "Tbzr6zyUSTWIJSnd9BFFsA",
+            "nom": "JUS DE POMME",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1931,
+            "generation": 4
+          },
+          "mere": {
+            "id": "uXDO_lshTdymp72EYyuyKA",
+            "nom": "TAMISE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1941,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "S1F2CpXxS6SfCXk7V0j04w",
+        "nom": "BADINE",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1967,
+        "generation": 2,
+        "pere": {
+          "id": "wd2nSkToSk2_xG_5WnALRA",
+          "nom": "BEL AVENIR",
+          "race": "Demi Sang",
+          "sexe": "Male",
+          "annee_naissance": 1945,
+          "generation": 3,
+          "pere": {
+            "id": "5neDpn6pTgeHksSqHYmMrA",
+            "nom": "L'AVENIR",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1934,
+            "generation": 4
+          },
+          "mere": {
+            "id": "GWTD6KouTcK23kNf99mukQ",
+            "nom": "NICAELLA",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1935,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "r0_bld2VSEmbs525_cceUQ",
+          "nom": "PERLE DE NORVAL",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1959,
+          "generation": 3,
+          "pere": {
+            "id": "xFxb3L4WSxeky04uuS8lnA",
+            "nom": "RANTZAU",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1946,
+            "generation": 4
+          },
+          "mere": {
+            "id": "rW2R660qTr25BtSTFd0Wzw",
+            "nom": "HAUTESSE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1951,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Galoubet A": {
+    "id": "cIplDYydRJ63TjkiwzAIFw",
+    "nom": "GALOUBET A",
+    "race": "Selle Francais Section A",
+    "sexe": "Male",
+    "annee_naissance": 1972,
+    "generation": 0,
+    "pere": {
+      "id": "MPPTeyuhQpeB0pydY57gvw",
+      "nom": "ALME",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1966,
+      "generation": 1,
+      "pere": {
+        "id": "QauO7h3MRYW5qE_qrRHS_g",
+        "nom": "IBRAHIM",
+        "race": "Demi Sang",
+        "sexe": "Male",
+        "annee_naissance": 1952,
+        "generation": 2,
+        "pere": {
+          "id": "Gdhwyi8pRpOOmr1MxzGrdQ",
+          "nom": "THE LAST ORANGE",
+          "race": "Demi Sang",
+          "sexe": "Male",
+          "annee_naissance": 1941,
+          "generation": 3,
+          "pere": {
+            "id": "wDXCngtyRsWsALXapMZd9Q",
+            "nom": "ORANGE PEEL",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1919,
+            "generation": 4
+          },
+          "mere": {
+            "id": "raCA_m8ZTPyu2R5W9pVCbg",
+            "nom": "VELLEDA",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "ioCZ9dZcQByrCnqFR4iPcg",
+          "nom": "VAILLANTE",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1943,
+          "generation": 3,
+          "pere": {
+            "id": "3OJi5I1HRsOxRrnEEKyCHA",
+            "nom": "PORTE BONHEUR",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "generation": 4
+          },
+          "mere": {
+            "id": "LbAFxAD_RzyGOhrDj_7z4w",
+            "nom": "QUERQUEVILLE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1938,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "Syo9_hN9Rvy8lLEgBlud8A",
+        "nom": "GIRONDINE",
+        "race": "Demi Sang",
+        "sexe": "Femelle",
+        "annee_naissance": 1950,
+        "generation": 2,
+        "pere": {
+          "id": "_Iwbjzf4SgufNnsMNI2AXw",
+          "nom": "ULTIMATE (IRL)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1941,
+          "generation": 3,
+          "pere": {
+            "id": "FaR4vNnWQHSXLGtUDdtk8Q",
+            "nom": "UMIDWAR (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1931,
+            "generation": 4
+          },
+          "mere": {
+            "id": "xEUOJ7PYSvKaHXaq4rHPmg",
+            "nom": "NO GO (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1934,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "u6psDHDAQpeZtYj4hIh3OQ",
+          "nom": "J'VINS MARS",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1931,
+          "generation": 3,
+          "pere": {
+            "id": "frtdnIakQVSXJyxpwu6NaA",
+            "nom": "CYRUS",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "generation": 4
+          },
+          "mere": {
+            "id": "Ghv9_jmeRnWCUaDwhgYDyA",
+            "nom": "MAZETTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "YxvffRdLTRqSRpXzXxEJ0w",
+      "nom": "VITI",
+      "race": "Trotteur Francais",
+      "sexe": "Femelle",
+      "annee_naissance": 1965,
+      "generation": 1,
+      "pere": {
+        "id": "8BSgG_RKQOK9z_9Ox5m1aQ",
+        "nom": "NYSTAG",
+        "race": "Trotteur Francais",
+        "sexe": "Male",
+        "annee_naissance": 1957,
+        "generation": 2,
+        "pere": {
+          "id": "xDr3r787T9ifMWI6T05q0w",
+          "nom": "ABNER",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1944,
+          "generation": 3,
+          "pere": {
+            "id": "CB4lyLCyTceX8qZ8a5WW1A",
+            "nom": "ODOACRE",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1936,
+            "generation": 4
+          },
+          "mere": {
+            "id": "5HjAnipmTGmta3PVcXrdFA",
+            "nom": "GRACIEUSE VII",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1928,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "zsNjHnlKSGy6nEmpeRdWGQ",
+          "nom": "GUSTINE",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1950,
+          "generation": 3,
+          "pere": {
+            "id": "zyvcN_VeR2epcomfUElEFw",
+            "nom": "HERNANI III",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1929,
+            "generation": 4
+          },
+          "mere": {
+            "id": "jwj_LDXFRUmGBCNsYdwxZw",
+            "nom": "JUSTICE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1931,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "qTvSRUDyQbyNnYb1b8qcQA",
+        "nom": "IDA DE BOURGOIN",
+        "race": "Trotteur Francais",
+        "sexe": "Femelle",
+        "annee_naissance": 1952,
+        "generation": 2,
+        "pere": {
+          "id": "erm8qEJORuKYNOi_lm5S_w",
+          "nom": "BOUM III",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1945,
+          "generation": 3,
+          "pere": {
+            "id": "xjVelxa5TGGpBea6vbwbuA",
+            "nom": "OBOK",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1936,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ai4wuBAyQ26IdH1b22mLEQ",
+            "nom": "STAR WILLIAMS",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1940,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "_0nem8_GQcG9uU0AlgI25Q",
+          "nom": "CHOUQUETTE DE BOURGOIN",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1946,
+          "generation": 3,
+          "pere": {
+            "id": "qbbE2HJuR7eZOKF_ovU3kQ",
+            "nom": "OTHON DU VERDIER",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1936,
+            "generation": 4
+          },
+          "mere": {
+            "id": "hWESMB6uRJiJk7eWjJ3zrw",
+            "nom": "POUCETTE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1937,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Quidam de Revel": {
+    "id": "iOwG2ek_Q_KBWvVPlvFQ4w",
+    "nom": "QUIDAM DE REVEL",
+    "race": "Selle Francais Section A",
+    "sexe": "Male",
+    "annee_naissance": 1982,
+    "generation": 0,
+    "pere": {
+      "id": "4DEtSuxTQ1CIUaAKIl3zGw",
+      "nom": "JALISCO B",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1975,
+      "generation": 1,
+      "pere": {
+        "id": "MPPTeyuhQpeB0pydY57gvw",
+        "nom": "ALME",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1966,
+        "generation": 2,
+        "pere": {
+          "id": "QauO7h3MRYW5qE_qrRHS_g",
+          "nom": "IBRAHIM",
+          "race": "Demi Sang",
+          "sexe": "Male",
+          "annee_naissance": 1952,
+          "generation": 3,
+          "pere": {
+            "id": "Gdhwyi8pRpOOmr1MxzGrdQ",
+            "nom": "THE LAST ORANGE",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ioCZ9dZcQByrCnqFR4iPcg",
+            "nom": "VAILLANTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1943,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "Syo9_hN9Rvy8lLEgBlud8A",
+          "nom": "GIRONDINE",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1950,
+          "generation": 3,
+          "pere": {
+            "id": "_Iwbjzf4SgufNnsMNI2AXw",
+            "nom": "ULTIMATE (IRL)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "u6psDHDAQpeZtYj4hIh3OQ",
+            "nom": "J'VINS MARS",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1931,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "X0KALPt6SZmgw7n_yNoAIw",
+        "nom": "TANAGRA",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1963,
+        "generation": 2,
+        "pere": {
+          "id": "imTLytlJQCqApa2q2MFeiQ",
+          "nom": "FURIOSO (GBR)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1939,
+          "generation": 3,
+          "pere": {
+            "id": "hlMRJ9VnTCy3glUP9naKaQ",
+            "nom": "PRECIPITATION (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1933,
+            "generation": 4
+          },
+          "mere": {
+            "id": "x3LytPJ_T76_mO1JpFJ3Dg",
+            "nom": "MAUREEN (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1931,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "HVFeGHGISO2Pn52l9BjiZA",
+          "nom": "DELICIEUSE",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1947,
+          "generation": 3,
+          "pere": {
+            "id": "Tbzr6zyUSTWIJSnd9BFFsA",
+            "nom": "JUS DE POMME",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1931,
+            "generation": 4
+          },
+          "mere": {
+            "id": "bWxHsx_IR_CqmAQIq4RvyQ",
+            "nom": "TAPISSIERE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "nNd_xNbeT9KXFvvbYBfmeA",
+      "nom": "DIRKA",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1969,
+      "generation": 1,
+      "pere": {
+        "id": "HRi0yi2OR66X2zKLDrcrew",
+        "nom": "NANKIN",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1957,
+        "generation": 2,
+        "pere": {
+          "id": "e9szlQnlRMKHLK5M_A8_YA",
+          "nom": "FRA DIAVOLO",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1938,
+          "generation": 3,
+          "pere": {
+            "id": "yIoRkbCYTY2lmAhGCqJMLQ",
+            "nom": "BLACK DEVIL (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1931,
+            "generation": 4
+          },
+          "mere": {
+            "id": "h6XfHjEDS4SehiyVBjUyZg",
+            "nom": "FRAYEUR (IRL)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1928,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "_Rt5atRqSsG9im24UboWww",
+          "nom": "CONSTELLATION",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1946,
+          "generation": 3,
+          "pere": {
+            "id": "nELIUxYwRAObedH7xwH5Tw",
+            "nom": "PLEIN D'ESPOIRS",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1937,
+            "generation": 4
+          },
+          "mere": {
+            "id": "k6pSPfyGQuWjdVCoWjUsMg",
+            "nom": "HENRIETTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1942,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "IX65GbzKShGpjHLq6JtzdQ",
+        "nom": "ONDINE DE BAUGY",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1958,
+        "generation": 2,
+        "pere": {
+          "id": "Y2Apjcx_QG2pMLbnuztW_A",
+          "nom": "HARPHORTAS",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1939,
+          "generation": 3,
+          "pere": {
+            "id": "zwghGg7QQlqwdOysPC5njw",
+            "nom": "AMFORTAS",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "generation": 4
+          },
+          "mere": {
+            "id": "LrQXLa_vSue1R8cEuWHRCg",
+            "nom": "HARPORIA",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1927,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "GflDpQI2RXmyT3wSVBGi1Q",
+          "nom": "NADINE",
+          "race": "Demi Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1935,
+          "generation": 3,
+          "pere": {
+            "id": "nhD7G4JuR6mYAPQe0vTBzA",
+            "nom": "ISSU D'AMBLIE",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "generation": 4
+          },
+          "mere": {
+            "id": "Pyqdqg8ARdmgM1M6pcMGIg",
+            "nom": "IRLANDAISE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Diamant de Semilly": {
+    "id": "f5nxDVJFT_SIM8Kg7Kk6lQ",
+    "nom": "DIAMANT DE SEMILLY",
+    "race": "Selle Francais Section A",
+    "sexe": "Male",
+    "annee_naissance": 1991,
+    "generation": 0,
+    "pere": {
+      "id": "lM_HlDqRTPSCY80aMT_MJQ",
+      "nom": "LE TOT DE SEMILLY",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1977,
+      "generation": 1,
+      "pere": {
+        "id": "KEYppv9JQM_lc4uGOIyrxA",
+        "nom": "GRAND VENEUR",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1972,
+        "generation": 2,
+        "pere": {
+          "id": "JcpsF0ZFTv6F_DhUmna93Q",
+          "nom": "AMOUR DU BOIS",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1966,
+          "generation": 3,
+          "pere": {
+            "id": "iqF59f_2TpKvh4OzHDn2WQ",
+            "nom": "QUIRINAL",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1960,
+            "generation": 4
+          },
+          "mere": {
+            "id": "GYzgRwV5RPeFTdZb_51_4Q",
+            "nom": "MARGARETTE L A",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1956,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "uKbggK6nTQetm_k2Eiy50Q",
+          "nom": "TANAGRA G",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1963,
+          "generation": 3,
+          "pere": {
+            "id": "y03BE4pFQpCvuhFZdeCPeg",
+            "nom": "LE MIOCHE",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1951,
+            "generation": 4
+          },
+          "mere": {
+            "id": "lKTtXFPDT4ODeZxfHSrcGw",
+            "nom": "HARPETTE DE LA BUTTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1951,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "aL1edAEoThuRoM2FaKsDvw",
+        "nom": "VENUE DU TOT",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1965,
+        "generation": 2,
+        "pere": {
+          "id": "ITrA9_xlTzqePo88eVrySQ",
+          "nom": "JURISTE",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1953,
+          "generation": 3,
+          "pere": {
+            "id": "_Iwbjzf4SgufNnsMNI2AXw",
+            "nom": "ULTIMATE (IRL)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "9s4kWM5qTP2Xgl1qC4Yq8Q",
+            "nom": "ETEUSE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1948,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "tr6YabLnQhSm7JiA_t3ydA",
+          "nom": "RELIQUE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1961,
+          "generation": 3,
+          "pere": {
+            "id": "uDQH__eWSaWZAiPnDnDZag",
+            "nom": "LAURIER THYM",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1955,
+            "generation": 4
+          },
+          "mere": {
+            "id": "zWrp4wwwTKus8EFodcq5pQ",
+            "nom": "HISTOIRE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1951,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "wklpktHXSaq9xTMPoksUhA",
+      "nom": "VENISE DES CRESLES",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1987,
+      "generation": 1,
+      "pere": {
+        "id": "MDKG8yJxQi6XKwhB51ZnDg",
+        "nom": "ELF III",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1970,
+        "generation": 2,
+        "pere": {
+          "id": "QauO7h3MRYW5qE_qrRHS_g",
+          "nom": "IBRAHIM",
+          "race": "Demi Sang",
+          "sexe": "Male",
+          "annee_naissance": 1952,
+          "generation": 3,
+          "pere": {
+            "id": "Gdhwyi8pRpOOmr1MxzGrdQ",
+            "nom": "THE LAST ORANGE",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ioCZ9dZcQByrCnqFR4iPcg",
+            "nom": "VAILLANTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1943,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "4303_vBlS9CFVn7gAcRg8w",
+          "nom": "OSYRIS",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1958,
+          "generation": 3,
+          "pere": {
+            "id": "_Iwbjzf4SgufNnsMNI2AXw",
+            "nom": "ULTIMATE (IRL)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1941,
+            "generation": 4
+          },
+          "mere": {
+            "id": "wNTtIKyCSFSluBW7G08yEw",
+            "nom": "VICTOIRE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1943,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "xsJeitgySh6YPC2Ibxzm7A",
+        "nom": "MISS DES CRESLES",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1978,
+        "generation": 2,
+        "pere": {
+          "id": "iFj8f4CrS46jut_fB_nPdA",
+          "nom": "AMARPOUR",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1966,
+          "generation": 3,
+          "pere": {
+            "id": "aXVz6y5TQsyOU0tzhA6JwA",
+            "nom": "TANTIEME",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1947,
+            "generation": 4
+          },
+          "mere": {
+            "id": "7AXUNWC0RxWj7R5AnaLfyg",
+            "nom": "INDEPENDENCIA",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1957,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "Z6j6kQc5Q4_BEeF4F0_OHQ",
+          "nom": "URLURETTE",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1964,
+          "generation": 3,
+          "pere": {
+            "id": "mxLTZvy0Rlafy8x9wfRNtQ",
+            "nom": "FULMINANT",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1949,
+            "generation": 4
+          },
+          "mere": {
+            "id": "NhlBn1piTXKLS8OkO_ilYg",
+            "nom": "OUTREE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1958,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Rock'n Roll Semilly": {
+    "id": "Q_TfZ8iLQ_GSNRoEx74Tlw",
+    "nom": "ROCK'N ROLL SEMILLY",
+    "race": "Selle Francais Section A",
+    "sexe": "Male",
+    "annee_naissance": 2005,
+    "generation": 0,
+    "pere": {
+      "id": "f5nxDVJFT_SIM8Kg7Kk6lQ",
+      "nom": "DIAMANT DE SEMILLY",
+      "race": "Selle Francais Section A",
+      "sexe": "Male",
+      "annee_naissance": 1991,
+      "generation": 1,
+      "pere": {
+        "id": "lM_HlDqRTPSCY80aMT_MJQ",
+        "nom": "LE TOT DE SEMILLY",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1977,
+        "generation": 2,
+        "pere": {
+          "id": "KEYppv9JQM_lc4uGOIyrxA",
+          "nom": "GRAND VENEUR",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1972,
+          "generation": 3,
+          "pere": {
+            "id": "JcpsF0ZFTv6F_DhUmna93Q",
+            "nom": "AMOUR DU BOIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "uKbggK6nTQetm_k2Eiy50Q",
+            "nom": "TANAGRA G",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "aL1edAEoThuRoM2FaKsDvw",
+          "nom": "VENUE DU TOT",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1965,
+          "generation": 3,
+          "pere": {
+            "id": "ITrA9_xlTzqePo88eVrySQ",
+            "nom": "JURISTE",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1953,
+            "generation": 4
+          },
+          "mere": {
+            "id": "tr6YabLnQhSm7JiA_t3ydA",
+            "nom": "RELIQUE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1961,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "wklpktHXSaq9xTMPoksUhA",
+        "nom": "VENISE DES CRESLES",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1987,
+        "generation": 2,
+        "pere": {
+          "id": "MDKG8yJxQi6XKwhB51ZnDg",
+          "nom": "ELF III",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1970,
+          "generation": 3,
+          "pere": {
+            "id": "QauO7h3MRYW5qE_qrRHS_g",
+            "nom": "IBRAHIM",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1952,
+            "generation": 4
+          },
+          "mere": {
+            "id": "4303_vBlS9CFVn7gAcRg8w",
+            "nom": "OSYRIS",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1958,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "xsJeitgySh6YPC2Ibxzm7A",
+          "nom": "MISS DES CRESLES",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1978,
+          "generation": 3,
+          "pere": {
+            "id": "iFj8f4CrS46jut_fB_nPdA",
+            "nom": "AMARPOUR",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1966,
+            "generation": 4
+          },
+          "mere": {
+            "id": "Z6j6kQc5Q4_BEeF4F0_OHQ",
+            "nom": "URLURETTE",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1964,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "DIF7QJkxT9GpUgK7wGZlZw",
+      "nom": "LA MARE",
+      "race": "Selle Francais Section A",
+      "sexe": "Femelle",
+      "annee_naissance": 1999,
+      "generation": 1,
+      "pere": {
+        "id": "P5BEGI53R_ed_onNVOLAEg",
+        "nom": "APACHE D'ADRIERS",
+        "race": "Selle Francais Section A",
+        "sexe": "Male",
+        "annee_naissance": 1988,
+        "generation": 2,
+        "pere": {
+          "id": "GLQVrjNaQ7W7A5ank2o4TA",
+          "nom": "DOUBLE ESPOIR",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1969,
+          "generation": 3,
+          "pere": {
+            "id": "QauO7h3MRYW5qE_qrRHS_g",
+            "nom": "IBRAHIM",
+            "race": "Demi Sang",
+            "sexe": "Male",
+            "annee_naissance": 1952,
+            "generation": 4
+          },
+          "mere": {
+            "id": "jNtYOXyNTc2lHGMI5HQ9Vg",
+            "nom": "QUATRIEME ESPOIR",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1960,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "CkKAM8wFSuas91yaHvEeRQ",
+          "nom": "JOYEUSE DE CHOISY",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1975,
+          "generation": 3,
+          "pere": {
+            "id": "_Thj34jiSwC5oLJYAXEzLA",
+            "nom": "FELIX",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1965,
+            "generation": 4
+          },
+          "mere": {
+            "id": "qI4IpBULQfW4n_orbupCmw",
+            "nom": "VIOLETTE O",
+            "race": "Selle Francais Section A",
+            "sexe": "Femelle",
+            "annee_naissance": 1965,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "3Nd8cqB_QTOkU_WrnqC67Q",
+        "nom": "ORIELE DE LA MARE",
+        "race": "Selle Francais Section A",
+        "sexe": "Femelle",
+        "annee_naissance": 1980,
+        "generation": 2,
+        "pere": {
+          "id": "pFyGpkugQhqWcWBgkgg9Qg",
+          "nom": "URIEL",
+          "race": "Selle Francais Section A",
+          "sexe": "Male",
+          "annee_naissance": 1964,
+          "generation": 3,
+          "pere": {
+            "id": "HRi0yi2OR66X2zKLDrcrew",
+            "nom": "NANKIN",
+            "race": "Selle Francais Section A",
+            "sexe": "Male",
+            "annee_naissance": 1957,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ZHaaEXBRRd_rVFzj9OCKOA",
+            "nom": "JESABELLE DE BAUGY",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1953,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "OwBIRI_7Q3KpYjzo5ezABA",
+          "nom": "GOELETTE B",
+          "race": "Selle Francais Section A",
+          "sexe": "Femelle",
+          "annee_naissance": 1972,
+          "generation": 3,
+          "pere": {
+            "id": "gpQaoZH7QniqHlS2n9dqgw",
+            "nom": "GAUR",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1955,
+            "generation": 4
+          },
+          "mere": {
+            "id": "rM0f__KqQX6Hd3Rhnu6QlQ",
+            "nom": "JACOTTE",
+            "race": "Demi Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1953,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Ourasi": {
+    "id": "I4XuwHfHTFi7aY8U1XSQYw",
+    "nom": "OURASI",
+    "race": "Trotteur Francais",
+    "sexe": "Male",
+    "annee_naissance": 1980,
+    "generation": 0,
+    "pere": {
+      "id": "M7CnkpvMSUeMffAktiYe2Q",
+      "nom": "GREYHOUND",
+      "race": "Trotteur Francais",
+      "sexe": "Male",
+      "annee_naissance": 1972,
+      "generation": 1,
+      "pere": {
+        "id": "kBrWB_OXSTyENE5kGuiaxw",
+        "nom": "URA",
+        "race": "Trotteur Francais",
+        "sexe": "Male",
+        "annee_naissance": 1964,
+        "generation": 2,
+        "pere": {
+          "id": "ZdN_pdnTRnSGmo_9xPuhWg",
+          "nom": "CARIOCA II",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1946,
+          "generation": 3,
+          "pere": {
+            "id": "MluTfm1yT96JNA7Wbl4YMQ",
+            "nom": "MOUSKO WILLIAMS",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1934,
+            "generation": 4
+          },
+          "mere": {
+            "id": "8NPz_NuFSOGaplvzRGOkoQ",
+            "nom": "QUOVARIA",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1938,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "i_BBBzHOSfqo2XU_hxmgRw",
+          "nom": "GELINOTTE",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1950,
+          "generation": 3,
+          "pere": {
+            "id": "nZL0lNtTTp6cYqjGCiyITA",
+            "nom": "KAIROS",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1932,
+            "generation": 4
+          },
+          "mere": {
+            "id": "TYXK7E3NR9yOJzV7JlJ1pg",
+            "nom": "RHYTICERE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1939,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "_a7wKM_DR_yogiimS8cHsg",
+        "nom": "STRADA",
+        "race": "Trotteur Francais",
+        "sexe": "Femelle",
+        "annee_naissance": 1962,
+        "generation": 2,
+        "pere": {
+          "id": "_0IW3gs7TyyTNqDfRoIP2w",
+          "nom": "JAMIN",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1953,
+          "generation": 3,
+          "pere": {
+            "id": "xDr3r787T9ifMWI6T05q0w",
+            "nom": "ABNER",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1944,
+            "generation": 4
+          },
+          "mere": {
+            "id": "__sjKFBESDSt99K_xw2Bpg",
+            "nom": "DLADYS",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1947,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "S9rJTH6tT0yCtN63vEGE6w",
+          "nom": "ETCHIDA",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1948,
+          "generation": 3,
+          "pere": {
+            "id": "zyvcN_VeR2epcomfUElEFw",
+            "nom": "HERNANI III",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1929,
+            "generation": 4
+          },
+          "mere": {
+            "id": "DAPJgEm6Sp6KlQZLBdVHsQ",
+            "nom": "TRITA",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1941,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "nv1E2nHNQe6mwxwY93D__w",
+      "nom": "FLEURASIE",
+      "race": "Trotteur Francais",
+      "sexe": "Femelle",
+      "annee_naissance": 1971,
+      "generation": 1,
+      "pere": {
+        "id": "vo_J7YFOTLGHe7wVq6mAtg",
+        "nom": "REMEMBER",
+        "race": "Trotteur Francais",
+        "sexe": "Male",
+        "annee_naissance": 1961,
+        "generation": 2,
+        "pere": {
+          "id": "TW4pG3XdTTu58XAISVGnFA",
+          "nom": "ATUS II",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1944,
+          "generation": 3,
+          "pere": {
+            "id": "zyvcN_VeR2epcomfUElEFw",
+            "nom": "HERNANI III",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1929,
+            "generation": 4
+          },
+          "mere": {
+            "id": "q0cvico4RZOwpkV__EXYTQ",
+            "nom": "JUIGNETTES",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1931,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "rK9_NOn9SWKQhD4mk_wCow",
+          "nom": "BREDOUILLE",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1945,
+          "generation": 3,
+          "pere": {
+            "id": "ZK20R2AgQpihVDkGM3wUvA",
+            "nom": "QUIROGA II",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1938,
+            "generation": 4
+          },
+          "mere": {
+            "id": "aP4ORinPR4um5w0i0YNbgQ",
+            "nom": "STELE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1940,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "qhidN9_9RnmhOjSQdDkPXw",
+        "nom": "TANIA DU MONT",
+        "race": "Trotteur Francais",
+        "sexe": "Femelle",
+        "annee_naissance": 1963,
+        "generation": 2,
+        "pere": {
+          "id": "f0tFTNMcQ_iw1yNiHrCOMA",
+          "nom": "L'X",
+          "race": "Trotteur Francais",
+          "sexe": "Male",
+          "annee_naissance": 1955,
+          "generation": 3,
+          "pere": {
+            "id": "ZdN_pdnTRnSGmo_9xPuhWg",
+            "nom": "CARIOCA II",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1946,
+            "generation": 4
+          },
+          "mere": {
+            "id": "ElnTB7fcS8Wk5iS1GIKScg",
+            "nom": "UVETTE",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1942,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "0L3PSS7zQ8iQH2UQG_FE9Q",
+          "nom": "MONIQUA II",
+          "race": "Trotteur Francais",
+          "sexe": "Femelle",
+          "annee_naissance": 1956,
+          "generation": 3,
+          "pere": {
+            "id": "K_jiF9Q4TsS4sEmW4Fe4yQ",
+            "nom": "EURIPIDE",
+            "race": "Trotteur Francais",
+            "sexe": "Male",
+            "annee_naissance": 1948,
+            "generation": 4
+          },
+          "mere": {
+            "id": "dJgSpt10S1aWdjzL6KqkuQ",
+            "nom": "IGRA",
+            "race": "Trotteur Francais",
+            "sexe": "Femelle",
+            "annee_naissance": 1952,
+            "generation": 4
+          }
+        }
+      }
+    }
+  },
+  "Trêve": {
+    "id": "vds5Urg4QuSmnrpLEDNPSA",
+    "nom": "TREVE",
+    "race": "Pur Sang",
+    "sexe": "Femelle",
+    "annee_naissance": 2010,
+    "generation": 0,
+    "pere": {
+      "id": "3uE4mzgoSGyemW7PdRXwjQ",
+      "nom": "MOTIVATOR (GBR)",
+      "race": "Pur Sang",
+      "sexe": "Male",
+      "annee_naissance": 2002,
+      "generation": 1,
+      "pere": {
+        "id": "wXn2s4G_Qay6BBWb9BXUyQ",
+        "nom": "MONTJEU (IRL)",
+        "race": "Pur Sang",
+        "sexe": "Male",
+        "annee_naissance": 1996,
+        "generation": 2,
+        "pere": {
+          "id": "cg83c0eoRSmFLXv0tTP7jw",
+          "nom": "SADLER'S WELLS (USA)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1981,
+          "generation": 3,
+          "pere": {
+            "id": "WpMMrUoaQNGQxDlDh7HP1Q",
+            "nom": "NORTHERN DANCER (CAN)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1961,
+            "generation": 4
+          },
+          "mere": {
+            "id": "bWiwyJYNTROS702trOU0AA",
+            "nom": "FAIRY BRIDGE (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1975,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "EzUS1jblR1Ovp1K1iGWtaA",
+          "nom": "FLORIPEDES",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1985,
+          "generation": 3,
+          "pere": {
+            "id": "X1A1spF6Rra_Ys18WIsm4w",
+            "nom": "TOP VILLE (IRL)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1976,
+            "generation": 4
+          },
+          "mere": {
+            "id": "19UrA0xNSoiCMO5VbvmhKw",
+            "nom": "TOUTE CY",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1979,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "IgYIZVjlRQizdJ5_xD9DWg",
+        "nom": "OUT WEST (USA)",
+        "race": "Pur Sang",
+        "sexe": "Femelle",
+        "annee_naissance": 1994,
+        "generation": 2,
+        "pere": {
+          "id": "gBozdSbIQIetya5u8UvLfg",
+          "nom": "GONE WEST (USA)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1984,
+          "generation": 3,
+          "pere": {
+            "id": "bp054Fg3QNWYrQLGjpszyQ",
+            "nom": "MR PROSPECTOR (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1970,
+            "generation": 4
+          },
+          "mere": {
+            "id": "fKOYEXA9R2SqQBp5XvpNFA",
+            "nom": "SECRETTAME (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1978,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "4ikgYwAYSkiSNb8dFDhoQA",
+          "nom": "CHELLINGOUA (USA)",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1983,
+          "generation": 3,
+          "pere": {
+            "id": "sLaYCOu5SYSBsnwJwS8w1Q",
+            "nom": "SHARPEN UP (GBR)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "6y6u1NW8SYaCndGl62MVRA",
+            "nom": "UNCOMMITTED (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1974,
+            "generation": 4
+          }
+        }
+      }
+    },
+    "mere": {
+      "id": "lKFZI1qFSDKlsDReKuWehg",
+      "nom": "TREVISE",
+      "race": "Pur Sang",
+      "sexe": "Femelle",
+      "annee_naissance": 2000,
+      "generation": 1,
+      "pere": {
+        "id": "HulgFjD8S9O8mraxroCGEQ",
+        "nom": "ANABAA (USA)",
+        "race": "Pur Sang",
+        "sexe": "Male",
+        "annee_naissance": 1992,
+        "generation": 2,
+        "pere": {
+          "id": "v6X11TPaSRCoQPWiUBPZMQ",
+          "nom": "DANZIG (USA)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1977,
+          "generation": 3,
+          "pere": {
+            "id": "WpMMrUoaQNGQxDlDh7HP1Q",
+            "nom": "NORTHERN DANCER (CAN)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1961,
+            "generation": 4
+          },
+          "mere": {
+            "id": "zQfvBBfgR6WL1mm_5IUOlQ",
+            "nom": "PAS DE NOM (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1968,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "lrejqIPOTmOQhRTYygO_lg",
+          "nom": "BALBONELLA",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1984,
+          "generation": 3,
+          "pere": {
+            "id": "0dxLCwR9TUWq8ae9HFBSMA",
+            "nom": "GAY MECENE (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1975,
+            "generation": 4
+          },
+          "mere": {
+            "id": "EChaqRMKSZqB312HekhYOQ",
+            "nom": "BAMIERES",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1978,
+            "generation": 4
+          }
+        }
+      },
+      "mere": {
+        "id": "XrQoaxBqQ9eV3Ig4wyrI4Q",
+        "nom": "TREVILLARI (USA)",
+        "race": "Pur Sang",
+        "sexe": "Femelle",
+        "annee_naissance": 1987,
+        "generation": 2,
+        "pere": {
+          "id": "nnjrKXGYTMKuaE08zRl9vA",
+          "nom": "RIVERMAN (USA)",
+          "race": "Pur Sang",
+          "sexe": "Male",
+          "annee_naissance": 1969,
+          "generation": 3,
+          "pere": {
+            "id": "z7NIdwJfSU2IUblz6fm3pw",
+            "nom": "NEVER BEND (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1960,
+            "generation": 4
+          },
+          "mere": {
+            "id": "oCSNQCnnQwaFFrOQD0_AmQ",
+            "nom": "RIVER LADY (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1963,
+            "generation": 4
+          }
+        },
+        "mere": {
+          "id": "lcURMG1USnKbFrVHi9CPLw",
+          "nom": "TREVILLA (USA)",
+          "race": "Pur Sang",
+          "sexe": "Femelle",
+          "annee_naissance": 1981,
+          "generation": 3,
+          "pere": {
+            "id": "fwMGj1ZnTdahBHHEocosmA",
+            "nom": "LYPHARD (USA)",
+            "race": "Pur Sang",
+            "sexe": "Male",
+            "annee_naissance": 1969,
+            "generation": 4
+          },
+          "mere": {
+            "id": "thnDlH9ERoaknAK9Qmf3IQ",
+            "nom": "TRILLION (USA)",
+            "race": "Pur Sang",
+            "sexe": "Femelle",
+            "annee_naissance": 1974,
+            "generation": 4
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+body {
+  font-family: "Ubuntu",sans-serif;
+  margin: 24px;
+
+  color:#0C1C46;
+}
+.case {
+  margin-left: 12px;
+}
+h1{
+  font-weight:700;
+}
+h2{
+  font-weight:500
+}
+
+select, input:not([type="range"]),button { 
+  cursor: pointer; 
+  font-family:"Ubuntu";
+  background:white;
+  padding:6px 12px;
+  border-radius:6px;
+  border: 1px solid #0C1C46;
+}
+button:hover { background: #deeee9; }
+#curseur { width: 300px; vertical-align: middle; accent-color: #0C1C46; }
+#anneeTexte { font-weight: bold; }
+.carre {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 4px;
+}
+.carre {
+  border-radius: 3px;
+}
+#vues {
+  display: flex;   /* côte à côte */
+  gap: 24px;
+}
+svg text{
+  font-family: "Ubuntu", sans-serif;
+}

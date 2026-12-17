@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Que devient le cheval français ?</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <script src="js/d3.v7.min.js"></script>
+  <script src="js/robes.js"></script>
+  <script src="js/courbes.js"></script>
+  <script src="js/carte.js?v=3"></script>
+  <script src = "js/arbre.js"></script>
+  
+</head>
+<body onload="createViz()">
+  <h1>Que devient le cheval français ?</h1>
+  <label>Année : <span id="anneeTexte">2023</span></label>
+  <input type="range" id="curseur" min="2008" max="2023" value="2023">
+  
+  <div id="legende">Naissances pour 100 km² :</div>
+  <p class="note">En gris : moins de 30 naissances, densité peu fiable.</p>
+  <h2 id="titreCourbes">Naissances par race, France métropolitaine</h2>
+  <button id="retour">Toute la France</button>
+<div id="vues">
+  <div id="carte"></div>
+  <div id="courbes"></div>
+</div>
+<h2 id="titreRobes">Proportion de chaque robe : toutes les races</h2>
+<select id="menuRace"></select>
+<p class="note">1 cheval représente 5 %. Les robes qui représentent moins de 1% ne sont pas affichées.</p>
+<div id="robes"></div>
+
+<h2 id="titreArbre">Arbre généalogique : Jappeloup</h2>
+<label>Cheval : <input id="chercheCheval" list="listeChevaux" placeholder="Chercher un cheval…"></label>
+<datalist id="listeChevaux"></datalist>
+<p class="note">De gauche à droite on a le cheval, ses parents, ses grands-parents… Le père est au-dessus de la mère. Un contour noir représente un recoupement dans l'arbre (un ancêtre présent plusieurs fois, consanguinité).</p>
+<div id="legendeArbre"></div>
+<div id="arbre"></div>
+<p class="fin">Page réalisée par Elouan Champéroux dans le cadre du cours de Visualisation des données de l'école polytechnique. Sources : IFCE (data.gouv.fr) pour les naissances, API Équidés sur infochevaux.ifce.fr, pour les robes et les pedigrees. Extraction : décembre 2026.</p>
+</body>
+</html>
